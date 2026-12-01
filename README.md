@@ -297,17 +297,20 @@ This is an illustrative configuration. Actual supported options should be define
 
 ### 3. Run the application
 
-Depending on the final project structure:
+Generate a still-frame preview (the default):
 
 ```bash
-python src/main.py
+python drone_portrait.py assets/reference/portrait.jpg --mode preview
 ```
 
-Or, if the project uses a root-level entry point:
+Render a standard MP4 after checking the preview:
 
 ```bash
-python drone_portrait.py
+python drone_portrait.py assets/reference/portrait.jpg --mode standard --render
 ```
+
+Available quality modes are `preview`, `standard`, and `high`. Use `--drones`,
+`--duration`, `--hold`, `--seed`, and `-o` to override output settings.
 
 ### 4. Preview before rendering
 
